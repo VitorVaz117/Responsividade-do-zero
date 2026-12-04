@@ -1,0 +1,30 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100vw;/*100% da viewport*/
+    height: 100vw;
+}
+
+.boxazul{/*boxazul é filho do body*/
+    width: 100%;/*100% da largura do pai*/
+    height: 100px;
+
+    background-color: rgb(80, 80, 227);
+
+    /*alinhar o texto*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /*formatar o texto*/
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+/*Quando a tela diminui ou aumenta o texto continua centralizado e a div boxazul acompanha o tamanho da tela. Porém o border-radius nao fica tão evidente quando aumentamos a tela*/
+

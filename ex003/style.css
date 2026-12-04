@@ -16,7 +16,13 @@
 }
 
 .boxverde{
-    max-width: 350px;/*a caixa verde ocupa 70% da largura disponível do conteúdo do elemento pai.*/
+    max-width: 350px;
+    /*
+    Se o espaço disponível for 1.000px, a caixa terá no máximo 350px.
+    Se o espaço disponível for 500px, continuará com no máximo 350px.
+    Se o espaço disponível for 250px, ela poderá diminuir para 250px.
+    */
+
     height: 100%;/*100% da altura do pai*/
 
     background-color: rgb(119, 52, 160);

@@ -7,30 +7,29 @@
 .container{
     /*width: 500px; a tag div é por padrao display: block.Ou seja, já ocupa a largura total*/
     height: 100px;
+    /*Como você está utilizando box-sizing: border-box globalmente, os 100px do pai incluem os 20px de padding.
 
+    Portanto, a área interna disponível para o filho é de apenas 80px.*/
     background-color: rgb(154, 154, 154);
-
     padding: 10px;
     border-radius: 10px;
 }
 
 .boxverde{
-    width: 70%;/*70% da largura do pai*/
+    width: 70%;/*a caixa verde ocupa 70% da largura disponível do conteúdo do elemento pai.*/
     height: 100%;/*100% da altura do pai*/
 
     background-color: rgb(52, 160, 58);
-
     border-radius: 10px;
 
     display: flex;
     margin: auto;/*centraliza a div boxverde na div container*/
-    margin-right: 40%;/*joga para esquerda, pois a margem vem da direita*/
-
+  
     /*alinha o texto na div boxverde (filho)*/
     justify-content: center;
     align-items: center;
 
     color: white;
     font-weight: bold;
-    
 }
+

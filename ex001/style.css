@@ -4,21 +4,22 @@
     box-sizing: border-box;
 }
 
+/*
 body{
-    width: 100vw;/*100% da viewport*/
-    height: 100vw;
+    width: 100vw; Não é necessário nesse caso. O body, por ser um elemento de bloco, já ocupa a largura disponível. Além disso, 100vw pode provocar rolagem horizontal em algumas situações.
 }
+*/
 
 .boxazul{/*boxazul é filho do body*/
     width: 100%;/*100% da largura do pai*/
-    height: 100px;
+    height: 100px;/*mantém a altura.*/
 
     background-color: rgb(80, 80, 227);
 
     /*alinhar o texto*/
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    display: flex;/*transforma a caixa em um container flexbox*/
+    align-items: center;/*centraliza verticalmente o texto*/
+    justify-content: center;/*entraliza horizontalmente o texto*/
 
     /*formatar o texto*/
     color: white;
@@ -27,4 +28,5 @@ body{
 }
 
 /*Quando a tela diminui ou aumenta o texto continua centralizado e a div boxazul acompanha o tamanho da tela. Porém o border-radius nao fica tão evidente quando aumentamos a tela*/
+
 

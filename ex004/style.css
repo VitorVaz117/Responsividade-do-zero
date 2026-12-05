@@ -1,0 +1,41 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    
+    /*width: 100vw; a tag div é por padrao display: block. Ou seja, já ocupa a largura total*/
+    height: 100px;
+
+    background-color: grey;
+    padding: 10px;
+    border-radius: 10px;
+
+    display: flex;/*faz com que os filhos fiquem um do lado do outro, ocupando a mesma linha.*/
+    /*justify-content: space-evenly;/*nao serve nesse caso. Pois não estica a largura dos elementos filhos*/
+
+    gap: 10px;/*distancia entre os filhos*/
+
+    flex-wrap: wrap;/*para os filhos quebrarem de linha ao ultrapassar a largura do elemento pai*/
+}
+
+.box{
+    /*height: 100%; não é necessário por conta do flex-grow*/
+ 
+    width: 200px;/*é necessário mesmo com o flex-grow para poder quebrar de linha os filhos quando ultrapassarem o tamanho da largura do elemento pai*/
+
+    background-color: rgb(254, 165, 0);
+
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    
+    flex-grow: 1;/*os filhos crescem de acordo com o pai*/
+
+    /*Alinhar texto*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

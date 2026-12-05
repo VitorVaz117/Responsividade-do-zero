@@ -7,7 +7,7 @@
 .container{
     
     /*width: 100vw; a tag div é por padrao display: block. Ou seja, já ocupa a largura total*/
-    height: 100px;
+    /*height: 100px;/*(ANEXO B)*/
 
     background-color: grey;
     padding: 10px;
@@ -24,8 +24,9 @@
 .box{
     /*height: 100%; não é necessário por conta do flex-grow*/
  
-    width: 200px;/*é necessário mesmo com o flex-grow para poder quebrar de linha os filhos quando ultrapassarem o tamanho da largura do elemento pai*/
-
+    /*width: 200px;/*(ANEXO A) é necessário mesmo com o flex-grow para poder quebrar de linha os filhos quando ultrapassarem o tamanho da largura do elemento pai*/
+    flex-basis: 200px;
+    
     background-color: rgb(254, 165, 0);
 
     color: white;
@@ -39,3 +40,31 @@
     justify-content: center;
     align-items: center;
 }
+
+/*
+ANEXO A
+
+Você comentou que ele é necessário para que os elementos quebrem de linha.
+
+Seu raciocínio está próximo do correto!
+
+Na verdade, o Flexbox utiliza o tamanho base dos elementos para decidir quando quebrar a linha.
+
+Como vc NAO definiu flex-basis, o valor padrão é auto, que considera o width nesse caso.
+
+Quero que futuramente vc pratique: flex-basis: 200px;
+
+Assim você controla explicitamente o tamanho inicial dos elementos no Flexbox.
+
+ANEXO B
+
+Aqui temos um problema potencial.
+
+Imagine quatro caixas distribuídas em quatro linhas diferentes em uma tela pequena. 
+
+O container continua tendo apenas 100px de altura!
+
+Isso pode provocar um comportamento indesejado na distribuição vertical dos elementos.
+*/
+
+

@@ -118,6 +118,7 @@ a{
 
 
 .boxopcoesbanner{
+    
     padding: 10px;
     
     background-color: rgb(255, 255, 255);
@@ -194,22 +195,15 @@ a{
 }
 
 .containerimagens{
-    background-color: rgb(255, 255, 255);
     display: flex;
     gap: 10px;
     padding: 5px;
     flex-wrap: wrap;
-
 }
 
 .imgdestinos{
     flex-basis: 160px;
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-position: center;
-    
     width: 15%;
-
     flex-grow: 1;
 }
 

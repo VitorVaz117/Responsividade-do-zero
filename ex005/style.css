@@ -2,36 +2,120 @@
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .container{
     display: flex;
     background-color: rgb(175, 175, 175);
 
-    flex-wrap: wrap;
+    flex-wrap: wrap;/*permite que os cards quebrem para a linha seguinte quando não couberem.*/
     gap: 10px;
     padding: 10px;
-
-    
 }
 
 .boxproduto{
-    flex-basis: 250px;
+    flex-basis: 250px; /*define o tamanho inicial de cada card.*/
     min-height: 650px;
 
     background-color: white;
     border: 1px solid black;
 
-    flex-grow: 1;
-    padding: 5px;
+    flex-grow: 1;/*permite que os cards cresçam para ocupar o espaço disponível.*/
+    padding: 20px;
+    border-radius: 30px;
 }
 
 .boximg{
+    margin-top: 10px;
     background-image: url(carro2.webp);
-    background-size: contain;
-    background-repeat: no-repeat;
+    background-size: contain; /*faz a imagem caber dentro do espaço disponível.*/
+    background-repeat: no-repeat;/*impede a repetição da imagem.*/
+    background-position: center;/*centraliza a imagem dentro da área da .boximg.*/
 
     /*obrigatorio definir a altura*/
-    min-height: 400px;
+    min-height: 300px;
 
+    border: 1px solid black;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.boxpreco{
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.boxpreco p{
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.destaquepreco{
+    border-radius: 20px;
+    
+    color: white;
+    padding: 5px 10px;
+    margin-bottom: 5px;
+    font-size: 15px;
+
+    font-weight: normal;
+    font-size: 20px;
+}
+
+#destaqueprecocor1{
+    background-color: orangered;
+}
+
+#destaqueprecocor2{
+    background-color: rgb(4, 94, 102);
+}
+
+#destaquecategoriascor2{
+    background-color: rgba(4, 94, 102, 0.662);
+}
+
+.boxproduto p{
+    text-align: justify;
+}
+
+.boxcategorias{
+    display: flex;
+    height: 50px;
+    justify-content: start;
+    align-items: center;
+    gap: 5px;
+}
+
+.destaquecategorias{
+    border-radius: 20px;
+    background-color: rgb(226, 106, 62);
+    color: white;
+
+    padding: 5px 10px;
+    margin-bottom: 5px;
+}
+
+.boxbotao{
+    flex-grow: 1;
+    background-color: orangered;
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;/*icones*/
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+i{
+    color: white;
+    font-weight: bold;
 }

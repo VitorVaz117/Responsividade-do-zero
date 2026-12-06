@@ -17,7 +17,7 @@
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
-    flex-grow: 1;
+
     background-color: rgb(255, 255, 255);
 
     display: flex;
@@ -25,7 +25,9 @@
     align-items: center;
 
     min-height: 100px;
-    width: 20%;
+    min-width: 100px;
+    flex-grow: 1;
+    
 }
 
 .boxopcoes{
@@ -37,10 +39,8 @@
     align-items: center;
     gap: 10px;
 
-    flex-wrap: wrap;
-
     padding: 10px;
-    width: 50%;/*ocupa 50% da largura do menu*/
+    
 }
 
 a{
@@ -84,4 +84,60 @@ a{
     border-radius: 3px;
     background-color: orangered;
     color: white;
+}
+
+.containerbanner{
+    background-image: url(banner1.avif);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    min-height: 400px;
+    padding: 50px;
+}
+
+.conteudo{ 
+    padding-top: 50px;
+    color: white;
+}
+
+.containeropcoesbanner{
+    display: flex;
+    background-color: white;
+
+    flex-wrap: wrap;
+
+    margin: auto;
+    margin-top: 100px;
+
+    gap: 5px;
+}
+
+.boxopcoesbanner{
+    flex-basis: 200px;
+    min-height: 50px;
+
+    padding: 10px;
+    
+    background-color: blueviolet;
+    
+    display: flex;
+    justify-content: space-between;
+    flex-grow: 1;
+}
+
+.ajusteicone{
+    background-color: black;
+}
+
+.ajusteicone i{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(0, 123, 255);
+    
+}
+
+.ajustetexto{
+    background-color: rgb(102, 102, 102);
 }

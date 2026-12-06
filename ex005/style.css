@@ -16,7 +16,7 @@
 
 .boxproduto{
     flex-basis: 250px; /*define o tamanho inicial de cada card.*/
-    min-height: 650px;
+    /*min-height: 650px;desnecessario*/
 
     background-color: white;
     border: 1px solid black;
@@ -24,12 +24,15 @@
     flex-grow: 1;/*permite que os cards cresçam para ocupar o espaço disponível.*/
     padding: 20px;
     border-radius: 30px;
+
+    display: flex;
+    flex-direction: column;/*deixa cada elemento um em baixo do outro*/
 }
 
 .boximg{
     margin-top: 10px;
     background-image: url(carro2.webp);
-    background-size: contain; /*faz a imagem caber dentro do espaço disponível.*/
+    background-size: cover; /*faz a imagem caber dentro do espaço disponível.*/
     background-repeat: no-repeat;/*impede a repetição da imagem.*/
     background-position: center;/*centraliza a imagem dentro da área da .boximg.*/
 
@@ -42,10 +45,10 @@
 }
 
 .boxpreco{
-    margin-top: 10px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+    margin-top: 10px;/*coloca o nome do produto e o preço lado a lado.*/
+    display: flex; 
+    align-items: center;/*alinha os dois verticalmente pelo centro.*/
+    justify-content: space-between;/*coloca o nome à esquerda e o preço à direita.*/
 }
 
 .boxpreco p{
@@ -87,6 +90,7 @@
     justify-content: start;
     align-items: center;
     gap: 5px;
+    margin-top: auto;/*Empurra um elemento para o fim do espaço disponível no eixo vertical quando ele está dentro de um contêiner Flexbox (display: flex; flex-direction: column;)*/
 }
 
 .destaquecategorias{
@@ -107,6 +111,7 @@
     justify-content: center;
     align-items: center;
     gap: 3px;/*icones*/
+    max-height: 20px;
 }
 
 a{

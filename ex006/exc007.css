@@ -202,7 +202,7 @@ a{
 }
 
 .imgdestinos{
-    flex-basis: 160px;
+    flex-basis: 160px;/*Define o tamanho inicial*/
     width: 15%;
     flex-grow: 1;
 }
@@ -213,3 +213,4 @@ a{
     text-align: center;
     padding: 20px;
 }
+

@@ -40,7 +40,7 @@
     gap: 10px;
 
     padding: 10px;
-    
+    flex-wrap: wrap;
 }
 
 a{
@@ -114,30 +114,46 @@ a{
 }
 
 .boxopcoesbanner{
-    flex-basis: 200px;
-    min-height: 50px;
-
     padding: 10px;
     
-    background-color: blueviolet;
+    background-color: rgb(255, 255, 255);
     
     display: flex;
-    justify-content: space-between;
+    justify-content: left;
     flex-grow: 1;
 }
 
 .ajusteicone{
-    background-color: black;
-}
-
-.ajusteicone i{
+    background-color: rgb(255, 255, 255);
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+.ajusteicone i{
     color: rgb(0, 123, 255);
-    
+    font-size: 25px;
+    margin: 10px;
 }
 
 .ajustetexto{
-    background-color: rgb(102, 102, 102);
+    color: black;
+    margin-right: auto;/*empurra o icone de seta pra o fim do espaço disponivel a direita*/
+}
+
+#bold{
+    font-weight: bold;
+}
+
+#botaosearch{
+    padding: 5px 20px;
+    border-radius: 10px;
+    background-color: orangered;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: auto;
 }
